@@ -1,0 +1,24 @@
+{
+  "name": "backend",
+  "version": "1.0.0",
+  "description": "my first try at backend developing",
+  "homepage": "https://github.com/kingfaculty/backend#readme",
+  "bugs": {
+    "url": "https://github.com/kingfaculty/backend/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kingfaculty/backend.git"
+  },
+  "license": "ISC",
+  "author": "Mike",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "express": "^5.2.1",
+    "mongoose": "^9.2.1"
+  }
+}
